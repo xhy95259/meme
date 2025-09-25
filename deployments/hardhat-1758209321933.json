@@ -1,0 +1,39 @@
+{
+  "network": {
+    "name": "hardhat",
+    "chainId": "31337",
+    "isTestnet": true
+  },
+  "contract": {
+    "name": "MemeToken",
+    "symbol": "MEME",
+    "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "deploymentTime": "2025-09-18T15:28:41.929Z"
+  },
+  "configuration": {
+    "taxRates": {
+      "buyTax": 5,
+      "sellTax": 10,
+      "transferTax": 2
+    },
+    "taxDistribution": {
+      "liquidity": 40,
+      "marketing": 30,
+      "burn": 20,
+      "reward": 10
+    },
+    "transactionLimits": {
+      "maxTransaction": "10,000,000 MEME",
+      "maxHolding": "50,000,000 MEME",
+      "cooldown": "30 seconds",
+      "maxDaily": "10 transactions"
+    },
+    "wallets": {
+      "marketing": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "liquidity": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "reward": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+    }
+  },
+  "verificationCommand": "本地网络无需验证"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "meme",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "coverage": "npx hardhat coverage",
+    "deploy:local": "npx hardhat run deploy/deploy.js --network localhost",
+    "deploy:goerli": "npx hardhat run deploy/deploy.js --network goerli",
+    "deploy:mainnet": "npx hardhat run deploy/deploy.js --network mainnet",
+    "verify": "npx hardhat verify --network"
+  },
+  "devDependencies": {
+    "@chainlink/contracts": "^1.3.0",
+    "@chainlink/env-enc": "^1.0.5",
+    "@nomicfoundation/hardhat-ethers": "^3.1.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.0.2",
+    "@openzeppelin/contracts-upgradeable": "^5.2.0",
+    "@openzeppelin/hardhat-upgrades": "^3.9.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.19",
+    "hardhat-deploy": "^0.12.4"
+  }
+}
